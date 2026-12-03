@@ -106,7 +106,7 @@ public class AuthController : ControllerBase
         {
             return Unauthorized(new { message = "This staff account is no longer active." });
         }
-
+        
         string facePath;
         try
         {
